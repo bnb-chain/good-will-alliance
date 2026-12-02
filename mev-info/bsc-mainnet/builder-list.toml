@@ -211,17 +211,33 @@ RPC = "https://bsc-mainnet-builder.nodereal.io"
 Website = "https://nodereal.io/"
 Description = "Advanced Infrastructure Provider for EVM blockchains."
 
-[flashblock-us]
+[flashblock-1]
 Address = "0x9c6b0870752cdd1b3f9aac28c0207e8126f8e1b8"
-RPC = "https://us.bsc.flashblock.trade"
+RPC = "https://bsc.flashblock.trade"
 Website = "https://www.flashblock.trade"
 Description = "Built for Traders. Lightning-Fast Transaction Execution on BSC."
+Contact = "support@flashblock.trade"
 
-[flashblock-eu]
+[flashblock-2]
 Address = "0x89b08890751b28511541f5fed08d7d964caae911"
-RPC = "https://us.bsc.flashblock.trade"
+RPC = "https://bsc.flashblock.trade"
 Website = "https://www.flashblock.trade"
 Description = "Built for Traders. Lightning-Fast Transaction Execution on BSC."
+Contact = "support@flashblock.trade"
+
+[flashblock-3]
+Address = "0x6ea52c7b11b55e3d5f9a4da3b478b01f48f45dd1"
+RPC = "https://bsc.flashblock.trade"
+Website = "https://www.flashblock.trade"
+Description = "Built for Traders. Lightning-Fast Transaction Execution on BSC."
+Contact = "support@flashblock.trade"
+
+[flashblock-4]
+Address = "0x79a11c26798f8673907a09f3fc169611da4729e9"
+RPC = "https://bsc.flashblock.trade"
+Website = "https://www.flashblock.trade"
+Description = "Built for Traders. Lightning-Fast Transaction Execution on BSC."
+Contact = "support@flashblock.trade"
 
 [hades-1]
 Address = "0x4ADE5000001e9e64254933cadE157d32d22Ff362"
