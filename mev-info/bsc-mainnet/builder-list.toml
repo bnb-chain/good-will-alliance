@@ -154,20 +154,6 @@ Website = "https://jetbldr.xyz/"
 Description = "JetBuilder on BSC network"
 Contact = "hi@jetbldr.xyz"
 
-[jetbldr-dublin]
-Address = "0xfd38358475078F81a45077f6e59dff8286e0dCA1"
-RPC = "https://rpc.bsc.jetbldr.xyz"
-Website = "https://jetbldr.xyz/"
-Description = "JetBuilder on BSC network"
-Contact = "hi@jetbldr.xyz"
-
-[jetbldr-tokyo]
-Address = "0x7F5fbFd8e2eB3160dF4c96757DEEf29E26F969a3"
-RPC = "https://rpc.bsc.jetbldr.xyz"
-Website = "https://jetbldr.xyz/"
-Description = "JetBuilder on BSC network"
-Contact = "hi@jetbldr.xyz"
-
 [jetbldr-virginia]
 Address = "0xA0Cde9891C6966fCe740817cc5576De2C669AB43"
 RPC = "https://rpc.bsc.jetbldr.xyz"
