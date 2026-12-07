@@ -96,25 +96,25 @@ Website = "https://www.blockrazor.io"
 Description = "We provide an audited builder solution that ensures each block, transaction, and bundle is scrutinized by authoritative security agencies. Utilizing multiple strategies and advanced algorithms, we aim to build the most valuable and secure blocks. Visit our website for more information!"
 Contact = "support@blockrazor.io"
 
-[bloxroute-builder-frankfurt]
+[bloxroute1]
 Address = "0x2873fc7aD9122933BECB384f5856f0E87918388d"
 RPC = "https://bsc-builder-frankfurt.blxrbdn.com"
 Website = "https://bloxroute.com"
 Contact = "support@bloxroute.com"
 
-[bloxroute-builder-nyc]
+[bloxroute2]
 Address = "0x2B217a4158933AAdE6D6494e3791D454B4D13AE7"
 RPC = "https://bsc-builder-nyc.blxrbdn.com"
 Website = "https://bloxroute.com"
 Contact = "support@bloxroute.com"
 
-[bloxroute-builder-singapore]
+[bloxroute3]
 Address = "0xE1ec1AeCE7953ecB4539749B9AA2eEF63354860a"
 RPC = "https://bsc-builder-singapore.blxrbdn.com"
 Website = "https://bloxroute.com"
 Contact = "support@bloxroute.com"
 
-[bloxroute-builder-virginia]
+[bloxroute4]
 Address = "0x89434FC3a09e583F2cb4e47A8B8fe58De8BE6a15"
 RPC = "https://bsc-builder-virginia.blxrbdn.com"
 Website = "https://bloxroute.com"
